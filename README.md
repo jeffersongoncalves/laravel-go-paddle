@@ -2,6 +2,10 @@
 
 # Laravel Go Paddle
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-paddle?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-paddle/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-paddle/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-paddle/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-paddle?style=flat-square)](LICENSE.md)
+
 [Paddle Billing](https://developer.paddle.com/api-reference/overview) API client for [Laravel for Go](https://go.laravel.com): products, prices, customers, subscriptions, transactions, discounts, adjustments, events, notifications, and webhook signature verification.
 
 Go port of [jeffersongoncalves/laravel-paddle](https://github.com/jeffersongoncalves/laravel-paddle).
